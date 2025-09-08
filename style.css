@@ -1,0 +1,28 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.head{
+    color: black;
+    text-align: center;
+    padding: 100px;
+    background-color: brown;
+    font-size: 50px;
+}
+.text{
+    display: flex;
+    background-color: green;
+    gap: 20px;
+    align-items: center;
+}
+.demo-one{
+    background-color: green;
+    border: 1px solid black;
+    padding: 30px 30px;
+
+}
+.demo-two{
+    background-color: green;
+    border: 1px solid black;
+    padding: 30px 30px;
+}
